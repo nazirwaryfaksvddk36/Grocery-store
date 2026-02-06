@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Home">
+      <div class="logo" aria-hidden="true">GS</div>
+      <div>
+        <h1>Admin Login</h1>
+        <p class="muted">Demo credentials</p>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Shop</a>
+      <a class="nav-link" href="cart.html">Cart <span id="cartBadge" class="badge" hidden>0</span></a>
+      <a class="nav-link active" href="login.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <section class="card">
+      <div class="card-head">
+        <h2>Sign in</h2>
+        <a class="link" href="index.html">← Back to shop</a>
+      </div>
+
+      <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+
+      <form id="loginForm" class="form">
+        <label class="field">
+          <span>Username</span>
+          <input id="username" type="text" placeholder="admin" required />
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input id="password" type="password" placeholder="1234" required />
+        </label>
+
+        <div class="row">
+          <button class="btn primary" type="submit">Login</button>
+        </div>
+
+        <p class="muted" style="margin-top:10px;">
+          Demo login: <code>admin</code> / <code>1234</code>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/store.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Grocery Store</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Home">
+      <div class="logo" aria-hidden="true">GS</div>
+      <div>
+        <h1>Grocery Store</h1>
+        <p class="muted">Shop products and checkout (demo)</p>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a class="nav-link active" href="index.html">Shop</a>
+      <a class="nav-link" href="cart.html">Cart <span id="cartBadge" class="badge" hidden>0</span></a>
+      <a class="nav-link" href="login.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-head">
+        <h2>Products</h2>
+        <div class="tools">
+          <input id="search" class="input" type="search" placeholder="Search by name…" />
+          <select id="filterCategory" class="input">
+            <option value="">All categories</option>
+          </select>
+          <select id="sortBy" class="input">
+            <option value="name-asc">Name (A→Z)</option>
+            <option value="name-desc">Name (Z→A)</option>
+            <option value="price-asc">Price (low→high)</option>
+            <option value="price-desc">Price (high→low)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+
+      <div id="productsGrid" class="grid"></div>
+
+      <div id="emptyState" class="empty" hidden>
+        <p><strong>No products available.</strong> Ask the admin to add products.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="muted">Tip: Add products from the Admin page (demo login: <code>admin</code> / <code>1234</code>).</p>
+  </footer>
+
+  <script src="js/store.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

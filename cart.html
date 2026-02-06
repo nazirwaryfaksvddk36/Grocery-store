@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Home">
+      <div class="logo" aria-hidden="true">GS</div>
+      <div>
+        <h1>Your Cart</h1>
+        <p class="muted">Review items before checkout</p>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Shop</a>
+      <a class="nav-link active" href="cart.html">Cart <span id="cartBadge" class="badge" hidden>0</span></a>
+      <a class="nav-link" href="login.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-head">
+        <h2>Cart Items</h2>
+        <div class="row">
+          <button id="clearCartBtn" class="btn danger ghost" type="button">Clear Cart</button>
+        </div>
+      </div>
+
+      <div id="message" class="message" role="status" aria-live="polite" hidden></div>
+
+      <div class="table-wrap">
+        <table class="table" aria-label="Cart table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th class="num">Price</th>
+              <th class="num">Qty</th>
+              <th class="num">Line Total</th>
+              <th class="actions-col">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="cartTbody"></tbody>
+        </table>
+      </div>
+
+      <div id="emptyState" class="empty" hidden>
+        <p><strong>Your cart is empty.</strong> Go to the shop and add something.</p>
+      </div>
+
+      <div class="summary">
+        <div class="summary-row">
+          <span class="muted">Subtotal</span>
+          <strong id="subtotal">$0.00</strong>
+        </div>
+        <div class="summary-row">
+          <span class="muted">Tax (5%)</span>
+          <strong id="tax">$0.00</strong>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <strong id="total">$0.00</strong>
+        </div>
+
+        <div class="row">
+          <a id="checkoutLink" class="btn primary" href="checkout.html">Proceed to Checkout</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/store.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
